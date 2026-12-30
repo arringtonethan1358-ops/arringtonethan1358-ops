@@ -1,6 +1,6 @@
 # Ethan Arrington
 
-Finance student at North Central Texas College, headed to UNT for a BBA in Finance.
+Student at UNT, Pursuing BBA in Finance
 
 **Focus:** using AI agents for financial research  
 **Studying for:** CFA Level I  
